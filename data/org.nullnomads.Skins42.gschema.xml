@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.nullnomads.Skins42.SortMode">
+    <value nick="name-asc" value="0"/>
+    <value nick="name-desc" value="1"/>
+    <value nick="date-new" value="2"/>
+    <value nick="date-old" value="3"/>
+  </enum>
+
+  <enum id="org.nullnomads.Skins42.ModelType">
+    <value nick="auto" value="0"/>
+    <value nick="classic" value="1"/>
+    <value nick="slim" value="2"/>
+  </enum>
+
+  <schema id="org.nullnomads.Skins42" path="/org/nullnomads/Skins42/">
+    <key name="skins-folder" type="s">
+      <default>""</default>
+      <summary>Folder to scan for skin PNG files</summary>
+    </key>
+    <key name="render-folder" type="s">
+      <default>""</default>
+      <summary>Folder where rendered PNGs are saved</summary>
+    </key>
+    <key name="last-skin" type="s">
+      <default>""</default>
+      <summary>Path of the last previewed skin</summary>
+    </key>
+    <key name="default-animation" type="s">
+      <default>"t-pose"</default>
+      <summary>Animation applied when opening a skin</summary>
+    </key>
+    <key name="sort-mode" enum="org.nullnomads.Skins42.SortMode">
+      <default>"name-asc"</default>
+      <summary>Grid sort order</summary>
+    </key>
+    <key name="model-type" enum="org.nullnomads.Skins42.ModelType">
+      <default>"auto"</default>
+      <summary>Default player model type</summary>
+    </key>
+    <key name="show-overlay" type="b">
+      <default>true</default>
+      <summary>Render the second (overlay) layer by default</summary>
+    </key>
+    <key name="bg-color" type="s">
+      <default>"#3a3a3aff"</default>
+      <summary>Preview background color (RGBA hex)</summary>
+    </key>
+    <key name="paned-position" type="i">
+      <default>320</default>
+      <summary>Horizontal position of the main GtkPaned divider</summary>
+    </key>
+    <key name="export-resolution" type="i">
+      <default>1024</default>
+      <summary>Target side length of exported PNG renders</summary>
+    </key>
+    <key name="window-width" type="i">
+      <default>960</default>
+      <summary>Saved window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>620</default>
+      <summary>Saved window height</summary>
+    </key>
+  </schema>
+</schemalist>

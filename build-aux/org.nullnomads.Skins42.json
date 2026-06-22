@@ -1,0 +1,48 @@
+{
+    "id": "org.nullnomads.Skins42",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "47",
+    "sdk": "org.gnome.Sdk",
+    "sdk-extensions": [
+        "org.freedesktop.Sdk.Extension.rust-stable"
+    ],
+    "command": "skins42",
+    "finish-args": [
+        "--socket=wayland",
+        "--device=dri",
+        "--filesystem=xdg-pictures",
+        "--filesystem=home:ro"
+    ],
+    "build-options": {
+        "append-path": "/usr/lib/sdk/rust-stable/bin",
+        "env": {
+            "CARGO_HOME": "/run/build/skins42/cargo"
+        }
+    },
+    "modules": [
+        {
+            "name": "skins42",
+            "buildsystem": "simple",
+            "build-options": {
+                "build-args": [
+                    "--share=network"
+                ]
+            },
+            "build-commands": [
+                "cargo build --release",
+                "install -Dm755 target/release/skins42 /app/bin/skins42",
+                "glib-compile-schemas data",
+                "install -Dm644 data/org.nullnomads.Skins42.gschema.xml /app/share/glib-2.0/schemas/org.nullnomads.Skins42.gschema.xml",
+                "install -Dm644 data/org.nullnomads.Skins42.desktop /app/share/applications/org.nullnomads.Skins42.desktop",
+                "install -Dm644 data/org.nullnomads.Skins42.metainfo.xml /app/share/metainfo/org.nullnomads.Skins42.metainfo.xml",
+                "install -Dm644 data/icons/hicolor/scalable/apps/org.nullnomads.Skins42.svg /app/share/icons/hicolor/scalable/apps/org.nullnomads.Skins42.svg"
+            ],
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": ".."
+                }
+            ]
+        }
+    ]
+}

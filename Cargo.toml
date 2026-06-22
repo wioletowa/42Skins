@@ -1,0 +1,27 @@
+[package]
+name = "skins42"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claude", "wioletowa"]
+description = "Minecraft skin viewer with 3D preview and animations"
+license = "GPL-3.0-or-later"
+
+[[bin]]
+name = "skins42"
+path = "src/main.rs"
+
+[dependencies]
+gtk = { version = "0.9", package = "gtk4", features = ["v4_12"] }
+adw = { version = "0.7", package = "libadwaita", features = ["v1_5"] }
+glow = "0.14"
+epoxy = "0.1"
+libloading = "0.8"
+image = "0.25"
+glam = "0.29"
+serde = { version = "1", features = ["derive"] }
+directories = "5"
+anyhow = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

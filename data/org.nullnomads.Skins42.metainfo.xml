@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.nullnomads.Skins42</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>42skins</name>
+  <summary>Minecraft skin viewer with 3D preview and animations</summary>
+
+  <description>
+    <p>
+      42skins — нативное GNOME-приложение для просмотра скинов Minecraft.
+      Сетка статичных 3D-превью, живой предпросмотр с орбитальной камерой,
+      пять анимаций (T-pose, бег, ходьба, приседание, ползание) и экспорт
+      кадра в PNG с прозрачным фоном.
+    </p>
+    <ul>
+      <li>Поддержка форматов 64×64 и 64×32, моделей classic и slim</li>
+      <li>Автоподгрузка скинов из выбранной папки</li>
+      <li>Экспорт в PNG с суперсэмплингом и копированием в буфер обмена</li>
+      <li>Адаптивная компоновка и полная поддержка тем Adwaita</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">org.nullnomads.Skins42.desktop</launchable>
+
+  <developer id="org.nullnomads">
+    <name>Claude &amp; wioletowa</name>
+  </developer>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="0.1.0" date="2026-06-22">
+      <description>
+        <p>Первый выпуск.</p>
+      </description>
+    </release>
+  </releases>
+</component>

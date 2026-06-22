@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3584e4"/>
+      <stop offset="1" stop-color="#1c71d8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="url(#bg)"/>
+  <!-- stylised Minecraft head -->
+  <g transform="translate(34 30)">
+    <rect x="0" y="0" width="60" height="60" rx="4" fill="#8a5a3b"/>
+    <rect x="0" y="0" width="60" height="22" rx="4" fill="#6b4a2f"/>
+    <!-- eyes -->
+    <rect x="12" y="28" width="12" height="10" fill="#ffffff"/>
+    <rect x="36" y="28" width="12" height="10" fill="#ffffff"/>
+    <rect x="16" y="28" width="8" height="10" fill="#5a8bd0"/>
+    <rect x="40" y="28" width="8" height="10" fill="#5a8bd0"/>
+    <!-- mouth -->
+    <rect x="16" y="44" width="28" height="6" fill="#3a2417"/>
+  </g>
+</svg>

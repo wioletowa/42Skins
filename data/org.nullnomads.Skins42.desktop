@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=42skins
+GenericName=Minecraft Skin Viewer
+Comment=Просмотрщик скинов Minecraft с 3D-предпросмотром и анимациями
+Exec=skins42
+Icon=org.nullnomads.Skins42
+Terminal=false
+Type=Application
+Categories=Graphics;Viewer;GTK;
+Keywords=Minecraft;skin;3D;viewer;
+StartupNotify=true
